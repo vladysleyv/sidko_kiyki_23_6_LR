@@ -4,11 +4,17 @@ publish_to: 'none'
 version: 0.1.0
 
 environment:
-  sdk: ^3.9.2
+  sdk: '>=3.9.2 <4.0.0'
 
 dependencies:
   flutter:
     sdk: flutter
+  # Бібліотека для запитів (Лаб 4)
+  http: ^1.2.0
+  # Бібліотека для унікальних ID
+  uuid: ^4.2.2
+  # Бібліотека для шрифтів (Лаб 3)
+  google_fonts: ^6.2.1
 
 dev_dependencies:
   flutter_test:
